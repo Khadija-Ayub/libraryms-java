@@ -1,0 +1,27 @@
+# NetBeans project files
+nbproject/private/
+build/
+dist/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+# Compiled classes
+*.class
+
+# JAR files
+*.jar
+*.war
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE settings
+.idea/
+*.iml
+.vscode/
+
+# Logs
+*.log
